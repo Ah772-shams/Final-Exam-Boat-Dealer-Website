@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tell us which boat you’re interested in and when you’d like to go.">
+  <title>Make an inquiry | Harbourline Boats</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Harbourline Boats home"><span class="brand-mark">H</span> Harbourline Boats</a>
+    <nav aria-label="Main navigation"><a href="index.html">Boats</a><a href="inquiry.html" aria-current="page">Make an inquiry</a></nav>
+  </header>
+  <main class="inquiry-page section-wrap">
+    <div class="inquiry-intro">
+      <p class="eyebrow eyebrow-dark">A QUICK QUESTION</p>
+      <h1>Thinking of<br>a day <em>out?</em></h1>
+      <p>Tell us which boat you like and when you’d like to head out from Helsinki. Submit the form to preview your inquiry details.</p>
+      <a class="back-link" href="index.html">← Back to the boats</a>
+    </div>
+    <form class="inquiry-form" id="inquiry-form">
+      <div class="form-field">
+        <label for="boat">Which boat are you interested in? <span aria-hidden="true">*</span></label>
+        <select id="boat" name="boat" required>
+          <option value="">Choose a boat</option>
+          <option value="boat-1">Sea Fern</option>
+          <option value="boat-2">Skerry 19</option>
+          <option value="boat-3">Northlight 24</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="form-field"><label for="name">Your name <span aria-hidden="true">*</span></label><input id="name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Name"></div>
+        <div class="form-field"><label for="email">Email address <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-field"><label for="date">Preferred date <span aria-hidden="true">*</span></label><input id="date" name="date" type="date" required></div>
+        <div class="form-field"><label for="guests">Number of guests <span aria-hidden="true">*</span></label><input id="guests" name="guests" type="number" min="1" max="6" required placeholder="1–6"></div>
+      </div>
+      <div class="form-field"><label for="message">Anything else we should know?</label><textarea id="message" name="message" rows="4" maxlength="500" placeholder="Add a note (optional)"></textarea></div>
+      <button class="button button-dark" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+      <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+      <p class="form-footnote">* Required fields. You can leave the note blank.</p>
+    </form>
+  </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark">H</span> Harbourline Boats</a><p>Made by Ahtasham Hussain, Qurat-Ul-Ain and Abdullah Ansar</p><span>© <span data-current-year></span> Harbourline Boats</span></footer>
+</body>
+</html>
